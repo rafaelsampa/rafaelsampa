@@ -63,10 +63,30 @@
 <br>
 <a href="https://www.producthunt.com/products/cipherlock?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-cipherlock-2" target="_blank" rel="noopener noreferrer"><img alt="CipherLock - Learn ciphers by breaking them. No tracking. | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1135963&amp;theme=dark&amp;t=1777610234230"></a>
 
-### Study Map
+<br>
 
-My handwritten notes on cryptography and side-channel attacks, published monthly from Obsidian.
+<div align="center">
+  <img src="/github-metrics.svg" alt="GitHub metrics" width="480" />
+</div>
+
+<br>
+
+<div align="center">
+
+### 🗺️ Study Map
+
+<em>A living record of what I've been studying lately. It's public on purpose: <br> to open up discussions and share what I'm learning along the way.</em>
+
+<br><br>
 
 <a href="https://rafaelsampa.github.io/study-map">
-  <img src="https://github.com/rafaelsampa/study-map/blob/main/assets/graph-preview.png?raw=true" alt="Study Map graph" width="600" />
+  <img src="https://img.shields.io/badge/Explore%20the%20map-8B5CF6?style=for-the-badge&logo=obsidian&logoColor=white" alt="Explore the map" />
 </a>
+
+<br><br>
+
+<a href="https://rafaelsampa.github.io/study-map">
+  <img src="https://github.com/rafaelsampa/study-map/blob/main/assets/graph-preview.png?raw=true" alt="Study Map graph" width="640" />
+</a>
+
+</div>
