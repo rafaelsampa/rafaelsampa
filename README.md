@@ -60,8 +60,6 @@
 - [**Vokaren**](https://github.com/rafaelsampa/vokaren): a platform that matches tabletop RPG players with active campaigns through structured filters. React, Express, Prisma, PostgreSQL, Jest. [Live demo](https://find-my-rpg-table.vercel.app).
 - [**CipherLock**](https://cipherlock.me): learn ciphers by breaking them, with daily challenges and no tracking.
 
-<br>
-<a href="https://www.producthunt.com/products/cipherlock?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-cipherlock-2" target="_blank" rel="noopener noreferrer"><img alt="CipherLock - Learn ciphers by breaking them. No tracking. | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1135963&amp;theme=dark&amp;t=1777610234230"></a>
 
 <br>
 
@@ -75,15 +73,9 @@
 
 ### 🗺️ Study Map
 
-<em>A living record of what I've been studying lately. It's public on purpose: <br> to open up discussions and share what I'm learning along the way.</em>
+<em>A living record of what I've been studying lately. It's public on purpose: <br> to open up discussions and share what I'm learning along the way.</em> <br> <a href="https://rafaelsampa.github.io/study-map"><b>Explore the map →</b></a>
 
-<br><br>
-
-<a href="https://rafaelsampa.github.io/study-map">
-  <img src="https://img.shields.io/badge/Explore%20the%20map-8B5CF6?style=for-the-badge&logo=obsidian&logoColor=white" alt="Explore the map" />
-</a>
-
-<br><br>
+<br>
 
 <a href="https://rafaelsampa.github.io/study-map">
   <img src="https://github.com/rafaelsampa/study-map/blob/main/assets/graph-preview.png?raw=true" alt="Study Map graph" width="640" />
