@@ -68,5 +68,5 @@
 My handwritten notes on cryptography and side-channel attacks, published monthly from Obsidian.
 
 <a href="https://rafaelsampa.github.io/study-map">
-  <img src="https://github.com/rafaelsampa/study-map/blob/main/assets/graph-preview.svg?raw=true" alt="Study Map graph" width="600" />
+  <img src="https://github.com/rafaelsampa/study-map/blob/main/assets/graph-preview.png?raw=true" alt="Study Map graph" width="600" />
 </a>
