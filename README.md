@@ -57,7 +57,7 @@
 
 ### Side-Projects
 
-- [**Vokaren**](https://github.com/rafaelsampa/vokaren) (Still on development, build-to-learn): a platform that matches tabletop RPG players with active campaigns through structured filters. React, Express, Prisma, PostgreSQL, Jest. [Live demo](https://find-my-rpg-table.vercel.app).
+- [**Vokaren**](https://github.com/rafaelsampa/vokaren) **(Still on development, build-to-learn)**: a platform that matches tabletop RPG players with active campaigns through structured filters. React, Express, Prisma, PostgreSQL, Jest. [Live demo](https://find-my-rpg-table.vercel.app).
 - [**CipherLock**](https://cipherlock.me): learn ciphers by breaking them, with daily challenges and no tracking.
 
 
