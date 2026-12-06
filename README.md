@@ -58,24 +58,10 @@ I build full-stack web apps, and on the side I study **lightweight cryptography 
 
 ## 🛠️ Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://find-my-rpg-table.vercel.app"><b>🎲 Vokaren</b></a><br>
-Matches tabletop RPG players with open campaigns through structured filters. In development, built to learn.<br>
-<sub>React · Express · Prisma · PostgreSQL · Jest</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://cipherlock.me"><b>🔑 CipherLock</b></a><br>
-Learn classical ciphers by breaking them. Daily challenges, no tracking.<br>
-<sub>cipherlock.me</sub>
-
-</td>
-</tr>
-</table>
+| Project | What it is | Built with |
+|---|---|---|
+| [**Vokaren**](https://find-my-rpg-table.vercel.app) | Matches tabletop RPG players with open campaigns through structured filters. In development, built to learn. | React, Express, Prisma, PostgreSQL, Jest |
+| [**CipherLock**](https://cipherlock.me) | Learn classical ciphers by breaking them. Daily challenges, no tracking. | Web |
 
 ## 💬 Ask me about
 
