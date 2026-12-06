@@ -68,12 +68,10 @@ I build full-stack web apps, and on the side I study **lightweight cryptography 
 
 <div align="center">
 
-<em>A living record of what I've been studying lately. It's public on purpose: <br> to open up discussions and share what I'm learning along the way.</em>
+<em>My study notes, the way I actually write them. <br> I made them public to talk about this stuff with people, and maybe help someone studying the same thing.</em>
 <br>
 <a href="https://rafaelsampa.github.io/study-map"><b>Explore the map →</b></a>
-
-<br><br>
-
+<br>
 <a href="https://rafaelsampa.github.io/study-map">
   <img src="https://github.com/rafaelsampa/study-map/blob/main/assets/graph-preview.png?raw=true" alt="Study Map graph" width="640" />
 </a>
