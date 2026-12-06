@@ -44,24 +44,22 @@
 
 # Hi, I'm Rafael 👋
 
-Software engineering intern at **Liferay** and Computer Science student at UNICAP (Recife, Brazil).
-I build full-stack web apps, and on the side I study **lightweight cryptography and IoT security**: right now, ASCON running on an ESP32.
+Software engineering intern at **Liferay** and Computer Science student at UNICAP (Recife, Brazil). I build full-stack web apps.
 
 📫 [rafaelssampaiobr@gmail.com](mailto:rafaelssampaiobr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rafael-in-a-nutshell/)
 
-|  |  |
-|---|---|
-| 🏢 **Work** | Software Engineering intern at Liferay (Engineering), since Oct 2026 |
-| 🎓 **Study** | B.Sc. Computer Science, UNICAP · TA for Software Infrastructure (2 semesters, selected by exam) |
-| 🔐 **Research** | Lightweight cryptography (ASCON) on ESP32 for medical IoT · side-channel attacks |
-| 🌍 **Languages** | Portuguese · English · French (lived a year in France) |
+<table>
+<tr><td>🎓 <b>Study</b></td><td>B.Sc. Computer Science, UNICAP · Former TA for Software Infrastructure (2024 and 2025, selected by exam)</td></tr>
+<tr><td>🔐 <b>Research</b></td><td>Lightweight cryptography (ASCON) on ESP32 for medical IoT · side-channel attacks</td></tr>
+<tr><td>🌍 <b>Languages</b></td><td>Portuguese · English · French (lived a year in France)</td></tr>
+</table>
 
 ## 🛠️ Projects
 
 | Project | What it is | Built with |
 |---|---|---|
 | [**Vokaren**](https://find-my-rpg-table.vercel.app) | Matches tabletop RPG players with open campaigns through structured filters. In development, built to learn. | React, Express, Prisma, PostgreSQL, Jest |
-| [**CipherLock**](https://cipherlock.me) | Learn classical ciphers by breaking them. Daily challenges, no tracking. | Web |
+| [**CipherLock**](https://cipherlock.me) | Learn classical ciphers by breaking them. Daily challenges, no tracking. | React, TypeScript, Vite, Tailwind, Vitest |
 
 ## 💬 Ask me about
 
@@ -73,7 +71,7 @@ I build full-stack web apps, and on the side I study **lightweight cryptography 
 
 <div align="center">
 
-<em>My study notes, the way I actually write them. <br> I made them public to talk about this stuff with people, and maybe help someone studying the same thing.</em>
+<em>My study notes (in Portuguese), the way I actually write them. <br> I made them public to talk about this stuff with people, and maybe help someone studying the same thing.</em>
 <br>
 <a href="https://rafaelsampa.github.io/study-map"><b>Explore the map →</b></a>
 <br>
