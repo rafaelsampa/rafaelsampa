@@ -3,7 +3,7 @@
   <br>
 
   <p>
-    <em>"Science, my lad, is made up of mistakes, but they are mistakes which it is useful to make, <br> because they lead little by little to the truth." — Jules Verne</em>
+    <em>"Science, my lad, is made up of mistakes, but they are mistakes which it is useful to make, <br> because they lead little by little to the truth."<br>Jules Verne</em>
   </p>
 
   <br>
@@ -26,7 +26,6 @@
 
   <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/Prisma-3FB1ED?style=for-the-badge&logo=prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white" />
 
@@ -43,42 +42,51 @@
 
 <br>
 
-### About Me
+# Hi, I'm Rafael 👋
 
-- 🔭 **The Goal**: My big dream is to apply my coding skills to complex problems in Astroinformatics, Cryptography and Embedded Systems.
+Software engineering intern at **Liferay** and Computer Science student at UNICAP (Recife, Brazil).
+I build full-stack web apps, and on the side I study **lightweight cryptography and IoT security**: right now, ASCON running on an ESP32.
 
-- 🛠️ **The Foundation**: Full-stack development with Node.js, TypeScript and React, plus a solid background in low-level logic with C, C++ and Java.
+📫 [rafaelssampaiobr@gmail.com](mailto:rafaelssampaiobr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rafael-in-a-nutshell/)
 
-- 💻 **The Current Focus**: Lightweight Cryptography and IoT security. I learn by building: implementing algorithms like ASCON on microcontrollers and developing projects around themes that motivate me.
+|  |  |
+|---|---|
+| 🏢 **Work** | Software Engineering intern at Liferay (Engineering), since Oct 2026 |
+| 🎓 **Study** | B.Sc. Computer Science, UNICAP · TA for Software Infrastructure (2 semesters, selected by exam) |
+| 🔐 **Research** | Lightweight cryptography (ASCON) on ESP32 for medical IoT · side-channel attacks |
+| 🌍 **Languages** | Portuguese · English · French (lived a year in France) |
 
-- 🏢 **Now**: Software Engineering intern at Liferay.
+## Projects
 
-- 📫 **Contact:** [rafaelssampaiobr@gmail.com](mailto:rafaelssampaiobr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rafael-in-a-nutshell/)
+| Project | What it is | Built with |
+|---|---|---|
+| [**Vokaren**](https://find-my-rpg-table.vercel.app) | Matches tabletop RPG players with open campaigns through structured filters. In development, built to learn. | React, Express, Prisma, PostgreSQL, Jest |
+| [**CipherLock**](https://cipherlock.me) | Learn classical ciphers by breaking them. Daily challenges, no tracking. | Web |
+| [**Study Map**](https://rafaelsampa.github.io/study-map) | My study notes, published as a navigable graph. | Obsidian, GitHub Pages |
 
-### Side-Projects
-
-- [**Vokaren**](https://github.com/rafaelsampa/vokaren) **(Still on development, build-to-learn)**: a platform that matches tabletop RPG players with active campaigns through structured filters. React, Express, Prisma, PostgreSQL, Jest. [Live demo](https://find-my-rpg-table.vercel.app).
-- [**CipherLock**](https://cipherlock.me): learn ciphers by breaking them, with daily challenges and no tracking.
-
-
-<br>
-
-<div align="center">
-  <img src="/github-metrics.svg" alt="GitHub metrics" width="480" />
-</div>
-
-<br>
+## 🗺️ Study Map
 
 <div align="center">
 
-### 🗺️ Study Map
-
-<em>A living record of what I've been studying lately. It's public on purpose: <br> to open up discussions and share what I'm learning along the way.</em> <br> <a href="https://rafaelsampa.github.io/study-map"><b>Explore the map →</b></a>
-
+<em>A living record of what I've been studying lately. It's public on purpose: <br> to open up discussions and share what I'm learning along the way.</em>
 <br>
+<a href="https://rafaelsampa.github.io/study-map"><b>Explore the map →</b></a>
+
+<br><br>
 
 <a href="https://rafaelsampa.github.io/study-map">
   <img src="https://github.com/rafaelsampa/study-map/blob/main/assets/graph-preview.png?raw=true" alt="Study Map graph" width="640" />
 </a>
 
+</div>
+
+## 💬 Ask me about
+
+- Running cryptography on microcontrollers, and why "lightweight" matters there
+- Side-channel attacks: breaking crypto by watching power consumption instead of the math
+- Honestly, anything about tabletop RPGs. I really love it
+
+<div align="center">
+  <br>
+  <img src="/github-metrics.svg" alt="GitHub metrics" />
 </div>
