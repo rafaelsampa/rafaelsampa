@@ -1,12 +1,12 @@
 <div align="center">
 
-  <br>
+# Hi, I'm Rafael 👋
 
-  <p>
-    <em>"Science, my lad, is made up of mistakes, but they are mistakes which it is useful to make, <br> because they lead little by little to the truth."<br>Jules Verne</em>
-  </p>
+Software engineering intern at **Liferay** and Computer Science student at UNICAP (Recife, Brazil). I build full-stack web apps.
 
-  <br>
+📫 [rafaelssampaiobr@gmail.com](mailto:rafaelssampaiobr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rafael-in-a-nutshell/)
+
+<br>
 
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
@@ -39,14 +39,6 @@
   <img src="https://img.shields.io/badge/Obsidian-%23483699.svg?style=for-the-badge&logo=obsidian&logoColor=white" />
 
 </div>
-
-<br>
-
-# Hi, I'm Rafael 👋
-
-Software engineering intern at **Liferay** and Computer Science student at UNICAP (Recife, Brazil). I build full-stack web apps.
-
-📫 [rafaelssampaiobr@gmail.com](mailto:rafaelssampaiobr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rafael-in-a-nutshell/)
 
 <table>
 <tr><td>🎓 <b>Study</b></td><td>B.Sc. Computer Science, UNICAP · Former TA for Software Infrastructure (2024 and 2025, selected by exam)</td></tr>
