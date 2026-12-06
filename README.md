@@ -56,13 +56,32 @@ I build full-stack web apps, and on the side I study **lightweight cryptography 
 | 🔐 **Research** | Lightweight cryptography (ASCON) on ESP32 for medical IoT · side-channel attacks |
 | 🌍 **Languages** | Portuguese · English · French (lived a year in France) |
 
-## Projects
+## 🛠️ Projects
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**Vokaren**](https://find-my-rpg-table.vercel.app) | Matches tabletop RPG players with open campaigns through structured filters. In development, built to learn. | React, Express, Prisma, PostgreSQL, Jest |
-| [**CipherLock**](https://cipherlock.me) | Learn classical ciphers by breaking them. Daily challenges, no tracking. | Web |
-| [**Study Map**](https://rafaelsampa.github.io/study-map) | My study notes, published as a navigable graph. | Obsidian, GitHub Pages |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://find-my-rpg-table.vercel.app"><b>🎲 Vokaren</b></a><br>
+Matches tabletop RPG players with open campaigns through structured filters. In development, built to learn.<br>
+<sub>React · Express · Prisma · PostgreSQL · Jest</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://cipherlock.me"><b>🔑 CipherLock</b></a><br>
+Learn classical ciphers by breaking them. Daily challenges, no tracking.<br>
+<sub>cipherlock.me</sub>
+
+</td>
+</tr>
+</table>
+
+## 💬 Ask me about
+
+- Running cryptography on microcontrollers, and why "lightweight" matters there
+- Side-channel attacks: breaking crypto by watching power consumption instead of the math
+- Honestly, anything about tabletop RPGs. I really love it
 
 ## 🗺️ Study Map
 
@@ -73,18 +92,9 @@ I build full-stack web apps, and on the side I study **lightweight cryptography 
 <a href="https://rafaelsampa.github.io/study-map"><b>Explore the map →</b></a>
 <br>
 <a href="https://rafaelsampa.github.io/study-map">
-  <img src="https://github.com/rafaelsampa/study-map/blob/main/assets/graph-preview.png?raw=true" alt="Study Map graph" width="640" />
+  <img src="https://github.com/rafaelsampa/study-map/blob/main/assets/graph-preview.png?raw=true" alt="Study Map graph" width="560" />
 </a>
+<br><br>
+<img src="/github-metrics.svg" alt="GitHub metrics" />
 
-</div>
-
-## 💬 Ask me about
-
-- Running cryptography on microcontrollers, and why "lightweight" matters there
-- Side-channel attacks: breaking crypto by watching power consumption instead of the math
-- Honestly, anything about tabletop RPGs. I really love it
-
-<div align="center">
-  <br>
-  <img src="/github-metrics.svg" alt="GitHub metrics" />
 </div>
